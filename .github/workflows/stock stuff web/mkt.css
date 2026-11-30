@@ -1,0 +1,36 @@
+/* MKT page */
+#page-mkt .pw{padding:8px 16px 26px;display:grid;gap:8px}
+.mkbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:#050505;border:1px solid var(--line2);padding:6px 8px}
+.mkbar input#mkQ{width:180px;background:#000;color:var(--flip);border:1px solid var(--line2);padding:2px 6px}
+.mkbar .mkhint{margin-left:auto;color:var(--mute);font-size:12px}
+.mkbar .mkupd{background:var(--tint);color:var(--accent);border:1px solid var(--line2);padding:3px 12px;cursor:pointer;border-radius:4px;font:inherit;font-size:12px}
+.mkbar .mkupd:disabled{opacity:.5;cursor:wait}
+.mkbar .mkmsg{margin-left:10px;font-size:12px;opacity:.85;color:var(--accent)}
+.mkdetail{background:#050505;border:1px solid var(--line2)}
+.mkdetail h2{margin:0;background:var(--accent);color:#000;font-size:12px;padding:2px 8px;text-transform:uppercase;letter-spacing:.04em;display:flex;gap:10px;align-items:center}
+.mkdetail h2 .sp{flex:1}
+.mkdetail h2 button,.mkdetail h2 a{background:#000;color:var(--accent);border:0;padding:1px 8px;font:inherit;font-size:11px;cursor:pointer;text-decoration:none;text-transform:none}
+.mkdetail h2 button.on{background:var(--flip);color:#000}
+.mkbig{display:flex;gap:18px;align-items:baseline;padding:6px 10px 0}
+.mkbig b{font-size:26px;color:var(--flip);font-weight:600}
+.mkplot{height:340px}
+.mkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.mkcat{grid-column:1/-1;color:#000;background:var(--accent);font-size:12px;padding:2px 8px;text-transform:uppercase;letter-spacing:.04em;margin-top:6px}
+.mkcard{background:#050505;border:1px solid var(--line2);padding:6px 8px;cursor:pointer;min-width:0}
+.mkcard:hover{background:var(--tint)}
+.mkcard.sel{border-color:var(--flip);background:var(--tint)}
+.mkcard .nm{color:var(--accent);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mkcard .vl{display:flex;justify-content:space-between;align-items:baseline;gap:6px;margin-top:2px}
+.mkcard .vl b{color:var(--flip);font-size:18px;font-weight:600;font-variant-numeric:tabular-nums}
+.mkcard .ch{font-size:12px;font-variant-numeric:tabular-nums}
+.mkcard .ch.up{color:#33dd66}.mkcard .ch.dn{color:#ff5544}.mkcard .ch.fl{color:var(--mute)}
+.mkcard .dt{color:var(--mute);font-size:10px;margin-top:1px}
+.mkcard svg{display:block;width:100%;height:46px;margin-top:3px}
+.mkcard.none{opacity:.45;cursor:default}
+.mknote{color:var(--mute);font-size:12px;line-height:1.5;padding:4px 2px}
+
+table.mksec{border-collapse:collapse;width:100%;font-size:12px;font-variant-numeric:tabular-nums}
+table.mksec th{color:var(--accent);text-align:right;font-weight:500;padding:3px 8px;border-bottom:1px solid var(--line2);font-size:11px}
+table.mksec th:first-child,table.mksec td:first-child{text-align:left}
+table.mksec td{color:var(--flip);text-align:right;padding:3px 8px;border-bottom:1px solid var(--tint)}
+table.mksec tr.tot td{color:var(--accent);font-weight:600;border-top:1px solid var(--line2)}

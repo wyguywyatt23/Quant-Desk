@@ -1,0 +1,30 @@
+/* MACRO page */
+#page-macro .pw{padding:8px 16px 26px;display:grid;gap:8px}
+.mcbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:#050505;border:1px solid var(--line2);padding:6px 8px}
+.mcbar input#mcQ{width:180px;background:#000;color:var(--flip);border:1px solid var(--line2);padding:2px 6px}
+.mcbar .mchint{margin-left:auto;color:var(--mute);font-size:12px}
+.mcbar .mcupd{background:var(--tint);color:var(--accent);border:1px solid var(--line2);padding:3px 12px;cursor:pointer;border-radius:4px;font:inherit;font-size:12px}
+.mcbar .mcupd:disabled{opacity:.5;cursor:wait}
+.mcbar .mcmsg{margin-left:10px;font-size:12px;opacity:.85;color:var(--accent)}
+.mcdetail{background:#050505;border:1px solid var(--line2)}
+.mcdetail h2{margin:0;background:var(--accent);color:#000;font-size:12px;padding:2px 8px;text-transform:uppercase;letter-spacing:.04em;display:flex;gap:10px;align-items:center}
+.mcdetail h2 .sp{flex:1}
+.mcdetail h2 button,.mcdetail h2 a{background:#000;color:var(--accent);border:0;padding:1px 8px;font:inherit;font-size:11px;cursor:pointer;text-decoration:none;text-transform:none}
+.mcdetail h2 button.on{background:var(--flip);color:#000}
+.mcbig{display:flex;gap:18px;align-items:baseline;padding:6px 10px 0}
+.mcbig b{font-size:26px;color:var(--flip);font-weight:600}
+.mcplot{height:340px}
+.mcgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.mccat{grid-column:1/-1;color:#000;background:var(--accent);font-size:12px;padding:2px 8px;text-transform:uppercase;letter-spacing:.04em;margin-top:6px}
+.mccard{background:#050505;border:1px solid var(--line2);padding:6px 8px;cursor:pointer;min-width:0}
+.mccard:hover{background:var(--tint)}
+.mccard.sel{border-color:var(--flip);background:var(--tint)}
+.mccard .nm{color:var(--accent);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mccard .vl{display:flex;justify-content:space-between;align-items:baseline;gap:6px;margin-top:2px}
+.mccard .vl b{color:var(--flip);font-size:18px;font-weight:600;font-variant-numeric:tabular-nums}
+.mccard .ch{font-size:12px;font-variant-numeric:tabular-nums}
+.mccard .ch.up{color:#33dd66}.mccard .ch.dn{color:#ff5544}.mccard .ch.fl{color:var(--mute)}
+.mccard .dt{color:var(--mute);font-size:10px;margin-top:1px}
+.mccard svg{display:block;width:100%;height:46px;margin-top:3px}
+.mccard.none{opacity:.45;cursor:default}
+.mcnote{color:var(--mute);font-size:12px;line-height:1.5;padding:4px 2px}

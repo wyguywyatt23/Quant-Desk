@@ -1,0 +1,60 @@
+/* ===== PY terminal ===== */
+#page-py .pyw{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);gap:10px;padding:8px 16px 26px;align-items:start}
+@media(max-width:1200px){#page-py .pyw{grid-template-columns:1fr}}
+.pyt{position:relative;background:#010a04;border:1px solid #1f6b3a;box-shadow:0 0 0 1px #000,0 0 22px rgba(61,255,122,.14),inset 0 0 60px rgba(0,60,20,.35);display:flex;flex-direction:column;height:calc(100vh - 168px);min-height:520px}
+.pyt::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0,rgba(0,0,0,.16) 1px,transparent 1px,transparent 3px);mix-blend-mode:multiply;z-index:5}
+.pyt-h{display:flex;align-items:center;gap:10px;background:linear-gradient(90deg,#0b3d1d,#06210f);color:#3dff7a;padding:3px 10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid #1f6b3a;z-index:6}
+.pyt-h .dots i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;background:#ff3b30}.pyt-h .dots i:nth-child(2){background:var(--flip)}.pyt-h .dots i:nth-child(3){background:#3dff7a}
+.pyt-h .sp{flex:1}.pyt-h button{background:#000;color:#3dff7a;border:1px solid #1f6b3a;padding:0 8px;font-size:11px}.pyt-h button:hover{background:#3dff7a;color:#000}
+#pyState{padding:0 8px;font-weight:700;color:#000;background:var(--dim)}#pyState.ok{background:#3dff7a}#pyState.bad{background:#ff3b30}#pyState.run{background:var(--flip)}
+#pyProg{height:3px;background:#06210f;z-index:6}#pyProg i{display:block;height:100%;width:0;background:#3dff7a;box-shadow:0 0 8px #3dff7a;transition:width .4s}
+#pyOut{flex:1;overflow:auto;padding:10px 14px;color:#8dffb0;font:12.5px/1.45 "Cascadia Mono",Consolas,"Courier New",monospace;text-shadow:0 0 5px rgba(61,255,122,.45);z-index:1}
+#pyOut pre{margin:0 0 2px;white-space:pre-wrap;word-break:break-word;font:inherit;color:inherit}
+#pyOut .in{color:var(--flip);text-shadow:0 0 4px rgba(255,212,0,.4)}#pyOut .in b{color:var(--accent);margin-right:6px}
+#pyOut .err{color:#ff6b60;text-shadow:0 0 4px rgba(255,59,48,.4)}#pyOut .sys{color:#33a1ff;text-shadow:0 0 4px rgba(51,161,255,.4)}#pyOut .dim{color:#3b8f57}
+#pyOut .plot{margin:6px 0 10px;border:1px solid #1f6b3a;background:#000}
+#pyOut .banner{color:#3dff7a;text-shadow:0 0 8px #3dff7a;line-height:1.1;margin-bottom:6px}
+.pyi{display:flex;gap:8px;align-items:flex-start;border-top:1px solid #1f6b3a;background:#000a03;padding:6px 12px;z-index:6}
+.pyi b{color:var(--accent);font:700 13px "Cascadia Mono",Consolas,monospace;padding-top:3px;text-shadow:0 0 6px color-mix(in srgb,var(--accent) 60.0%,transparent)}
+#pyIn{flex:1;background:transparent;border:0;outline:none;resize:none;color:#ffe680;font:13px/1.4 "Cascadia Mono",Consolas,monospace;min-height:20px;max-height:180px;caret-color:#3dff7a;text-shadow:0 0 4px rgba(255,212,0,.4)}
+#pyIn:focus{outline:none;box-shadow:none}
+.pychips{display:flex;gap:6px;flex-wrap:wrap;padding:6px 12px;border-top:1px solid #0e3a1d;background:#010a04;z-index:6}
+.pychips button{background:#000;color:#3dff7a;border:1px solid #1f6b3a;padding:1px 8px;font-size:11px}.pychips button:hover{background:#3dff7a;color:#000}
+.pyl{display:flex;flex-direction:column;gap:10px}
+.pyl .box>h2{background:var(--accent)}
+.pyfil{display:flex;gap:6px;flex-wrap:wrap;padding:6px 8px 0}
+.pyfil input{flex:1;min-width:120px}
+.pyfil .st{padding:1px 8px;border:1px solid var(--line2);background:#000;color:var(--accent);font-size:11px}.pyfil .st.on{background:var(--accent);color:#000}
+#pyList{max-height:320px;overflow:auto;margin-top:6px}
+.pyr{display:grid;grid-template-columns:78px 1fr auto;gap:8px;padding:4px 8px;border-bottom:1px solid var(--tint);cursor:pointer;align-items:center;font-size:12px}
+.pyr:hover,.pyr.sel{background:var(--tint)}
+.pyr .id{font-weight:700;color:var(--flip)}.pyr small{color:var(--dim);display:block}
+.pyr .m{text-align:right;font-variant-numeric:tabular-nums;color:#e6e6e6}
+.bdg{display:inline-block;padding:0 6px;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#000;background:var(--dim);margin-left:4px}
+.bdg.baseline{background:#33a1ff}.bdg.candidate{background:#3dff7a}.bdg.partly{background:var(--flip)}.bdg.rejected{background:#ff3b30}.bdg.superseded{background:#6b6b6b;color:#fff}.bdg.invalid{background:#6b6b6b;color:#fff}
+#pyCard{padding:8px 10px;font-size:12px;line-height:1.5}
+#pyCard h3{margin:0 0 4px;color:var(--flip);font-size:14px}
+#pyCard .acts{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}
+
+#pyOut pre.in{cursor:pointer;border-left:2px solid transparent;padding-left:4px;margin-left:-6px}#pyOut pre.in:hover{background:rgba(255,212,0,.08);border-left-color:var(--accent)}
+
+.pyi.mon{display:block;padding:0}.pyi.mon>b{display:none}
+.pyed{height:170px;min-height:70px;max-height:60vh;resize:vertical;overflow:hidden;background:#000a03;flex:1;min-width:0}
+.pyhint{padding:2px 12px 4px;background:#000a03;color:#3b8f57;font:10.5px/1.3 "Cascadia Mono",Consolas,monospace;border-top:1px solid #0e3a1d;z-index:6}
+.pyhint b{color:var(--accent);font-weight:600}
+.pyed[hidden],.pyhint[hidden],#pyRun[hidden],#pyIn[hidden]{display:none!important}
+
+#pyOut pre.in{position:relative}
+#pyOut pre.in .del{position:absolute;right:2px;top:0;display:none;color:#ff6b60;background:#000;border:1px solid #ff3b30;padding:0 6px;font:11px/16px "Cascadia Mono",Consolas,monospace;cursor:pointer;text-shadow:none}
+#pyOut pre.in:hover .del{display:block}
+#pyOut pre.in .del:hover{background:#ff3b30;color:#000}
+
+.pysave{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:5px 12px;border-top:1px solid #0e3a1d;background:#010a04;z-index:6}
+.pysave .lbl{color:var(--accent);font:700 10.5px "Cascadia Mono",Consolas,monospace;letter-spacing:.12em}
+.pysave input#pyName{background:#000;color:#e6e6e6;border:1px solid #1f6b3a;padding:2px 6px;font:12px "Cascadia Mono",Consolas,monospace;width:190px}
+.pysave input#pyName:focus{outline:none;border-color:#3dff7a}
+.pysave select{background:#000;color:#3dff7a;border:1px solid #1f6b3a;padding:2px 4px;font:12px "Cascadia Mono",Consolas,monospace;max-width:220px}
+.pysave button{background:#000;color:#3dff7a;border:1px solid #1f6b3a;padding:1px 9px;font-size:11px}
+.pysave button:hover{background:#3dff7a;color:#000}
+.pysave #pyDel:hover{background:#ff3b30;border-color:#ff3b30;color:#000}
+#pySaveMsg{color:var(--flip);font:11px "Cascadia Mono",Consolas,monospace}

@@ -1,0 +1,15 @@
+/* ===== SPOT: chart spotlight ===== */
+#page-spot .spw{padding:8px 16px 26px;display:grid;gap:8px}
+.spbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#050505;border:1px solid var(--line2);padding:6px 8px}
+.spbar input#spSym{width:110px;text-transform:uppercase;font-weight:700;color:var(--flip);font-size:15px}
+.spbar .seg button.on,.sptools button.on{background:var(--accent);color:#000}
+.spbar .grp{display:flex;gap:4px;align-items:center}.spbar .grp>span{color:var(--dim);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em}
+.spq{display:flex;gap:14px;align-items:baseline;margin-left:auto;font-variant-numeric:tabular-nums}
+.spq b{font-size:22px;color:#fff}.spq small{color:var(--dim)}
+.sptools{display:flex;gap:4px;flex-wrap:wrap;align-items:center;background:#050505;border:1px solid var(--line2);padding:5px 8px}
+.sptools button{padding:2px 10px;border:1px solid var(--line2);background:#000;color:var(--accent);font-size:11.5px}.sptools button:hover{background:var(--line)}
+.sptools .sep{width:1px;height:20px;background:var(--line2);margin:0 6px}
+.sptools .sw{width:18px;height:18px;padding:0;border:2px solid #000;cursor:pointer}.sptools .sw.on{border-color:#fff}
+#spChart{height:calc(100vh - 250px);min-height:420px;background:#000;border:1px solid var(--line2);position:relative}
+#spTxt{position:absolute;display:none;z-index:20;background:#000;color:var(--flip);border:1px solid var(--accent);padding:2px 6px;min-width:140px}
+.sphint{color:var(--dim);font-size:11px}

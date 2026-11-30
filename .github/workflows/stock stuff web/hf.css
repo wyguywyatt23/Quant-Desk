@@ -1,0 +1,27 @@
+/* HF page */
+#page-hf .pw{padding:8px 16px 26px;display:grid;gap:8px}
+.hfbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:#050505;border:1px solid var(--line2);padding:6px 8px}
+.hfbar input#hfQ{width:210px;background:#000;color:var(--flip);border:1px solid var(--line2);padding:2px 6px}
+.hfbar .hfchk{color:var(--accent);font-size:12px}
+.hfbar .hfchip button{background:var(--accent);color:#000;border:0;padding:1px 8px;font-weight:700}
+.hfbar .hfhint{margin-left:auto;color:var(--mute);font-size:12px}
+.hfbar .hfdir,.hfbar .hfupd{background:var(--tint);color:var(--accent);border:1px solid var(--line2);padding:3px 12px;cursor:pointer;border-radius:4px;font:inherit;font-size:12px}
+.hfbar .hfupd:disabled{opacity:.5;cursor:wait}
+.hfbar .hfmsg{margin-left:10px;font-size:12px;opacity:.85;color:var(--accent)}
+.hfgrid{display:grid;grid-template-columns:minmax(380px,.8fr) 2fr;gap:8px}
+@media(max-width:1100px){.hfgrid{grid-template-columns:1fr}}
+.hfbox{background:#050505;border:1px solid var(--line2);min-width:0}
+.hfbox h2{margin:0;background:var(--accent);color:#000;font-size:12px;padding:2px 8px;text-transform:uppercase;letter-spacing:.04em}
+.hfbox h2 small{font-weight:400;text-transform:none;opacity:.7;margin-left:8px}
+.hfscroll{overflow:auto}
+.hfbox table{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}
+.hfbox th{position:sticky;top:0;background:var(--tint);color:var(--accent);text-align:left;padding:3px 8px;font-weight:600}
+.hfbox td{padding:2px 8px;border-top:1px solid var(--tint);white-space:nowrap;text-align:left}
+.hfbox tr[data-f],.hfbox td.tk{cursor:pointer}
+.hfbox tr[data-f]:hover{background:var(--tint)}
+.hfbox tr.sel{background:var(--tint)}
+.hfbox .up{color:#33dd66}.hfbox .am{color:var(--flip)}.hfbox .gy{color:var(--mute)}
+.hfbox .mine{color:var(--flip)}
+.hfbox a{color:var(--accent)}
+.hfnote{color:var(--mute);font-size:12px;line-height:1.5;padding:4px 2px}
+.hfbox td.num{text-align:right}.hfbox th:nth-last-child(2),.hfbox th:nth-last-child(3){text-align:right}.hfbox .sm{font-size:10px;max-width:260px;overflow:hidden;text-overflow:ellipsis}

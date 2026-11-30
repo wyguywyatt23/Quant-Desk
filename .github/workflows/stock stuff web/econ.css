@@ -1,0 +1,93 @@
+/* GEM · Global economics */
+#page-econ .pw{padding:8px 16px 26px;display:grid;gap:8px}
+#page-econ .ecbar{gap:10px}
+#page-econ .ecbar .sp{flex:1}
+#page-econ .seg{display:inline-flex;flex-wrap:wrap;gap:2px}
+#page-econ .seg button{background:#000;color:var(--accent);border:1px solid var(--line2);padding:2px 9px;font:inherit;font-size:12px;cursor:pointer}
+#page-econ .seg button.on{background:var(--accent);color:#000}
+#page-econ .mcupd{background:var(--tint);color:var(--accent);border:1px solid var(--line2);padding:3px 12px;cursor:pointer;border-radius:4px;font:inherit;font-size:12px}
+#page-econ .mcupd:disabled{opacity:.5;cursor:wait}
+#page-econ .mcmsg{margin-left:10px;font-size:12px;color:var(--accent)}
+#page-econ .mchint{color:var(--mute);font-size:11.5px}
+#page-econ .mcdetail{background:#050505;border:1px solid var(--line2);min-width:0}
+#page-econ .mcdetail h2{margin:0;background:var(--accent);color:#000;font-size:12px;padding:2px 8px;text-transform:uppercase;letter-spacing:.04em;display:flex;gap:10px;align-items:center}
+#page-econ .mcdetail h2 .sp{flex:1}
+#page-econ .mcdetail h2 button{background:#000;color:var(--accent);border:0;padding:1px 8px;font:inherit;font-size:11px;cursor:pointer}
+#page-econ .ecplot{height:360px;min-width:0}
+#page-econ .ecctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#050505;border:1px solid var(--line2);padding:6px 8px;font-size:12px;color:var(--accent)}
+#page-econ .ecctl select,#page-econ .ecctl input[type=text],#page-econ .ecctl input[type=date],#page-econ .ecctl input:not([type]),#page-econ .ecctl input[type=number]{background:#000;color:var(--flip);border:1px solid var(--line2);padding:2px 5px;font:inherit;font-size:12px}
+#page-econ .ecctl button{background:var(--tint);color:var(--accent);border:1px solid var(--line2);padding:2px 10px;cursor:pointer;font:inherit;font-size:12px;border-radius:3px}
+#page-econ .ecctl label{display:inline-flex;gap:4px;align-items:center;cursor:pointer}
+#page-econ .gy{color:var(--mute)}
+#page-econ .ecpick{background:#050505;border:1px solid var(--line2);padding:6px 8px;display:grid;gap:6px}
+#page-econ .ecpick input{width:100%;background:#000;color:var(--flip);border:1px solid var(--line2);padding:4px 8px;font:inherit}
+#page-econ .ecrow{display:flex;gap:10px;align-items:center}
+#page-econ .ecmini{color:var(--mute);font-size:11px;line-height:1.5;padding:2px 0}
+#page-econ .ecres{max-height:190px;overflow:auto;display:grid;gap:1px}
+#page-econ .ecres:empty{display:none}
+#page-econ .ecr{display:flex;justify-content:space-between;gap:10px;padding:3px 6px;cursor:pointer;font-size:12px;color:#e6c27a;background:#0a0702}
+#page-econ .ecr:hover{background:var(--tint)}
+#page-econ .ecr span{color:var(--mute);font-size:10.5px;white-space:nowrap}
+#page-econ .ecit{display:flex;gap:6px;align-items:center;padding:2px 0;font-size:12px}
+#page-econ .ecit .dot{width:10px;height:10px;border-radius:50%;flex:none}
+#page-econ .ecit .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#e6c27a}
+#page-econ .ecit select,#page-econ .ecit input{background:#000;color:var(--flip);border:1px solid var(--line2);font:inherit;font-size:11.5px;padding:1px 3px;width:auto}
+#page-econ .ecit input{width:52px}
+#page-econ .ecit button{background:none;border:0;color:#ff5544;cursor:pointer}
+#page-econ .ecstats{display:flex;flex-wrap:wrap;gap:6px 22px;padding:6px 10px;border-top:1px solid #2a1d08;font-size:12px}
+#page-econ .ecstats div{display:flex;flex-direction:column;min-width:0}
+#page-econ .ecstats b{color:var(--accent);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+#page-econ .ecstats span{color:#e6c27a}
+#page-econ .ecempty{padding:26px 16px;color:var(--mute);font-size:12.5px;line-height:1.6;text-align:center}
+#page-econ .ecnote{color:var(--mute);font-size:11.5px;line-height:1.55;padding:4px 2px}
+#page-econ .ech{margin:8px 0 0;color:#000;background:var(--accent);font-size:12px;padding:2px 8px;text-transform:uppercase;letter-spacing:.04em;font-weight:600}
+#page-econ .ecgal{background:#050505;border:1px solid var(--line2);padding:6px 8px;font-size:12px;color:var(--accent)}
+#page-econ .ecgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:4px;margin-top:6px}
+#page-econ .ecgrid button{text-align:left;background:#0a0702;color:#e6c27a;border:1px solid var(--line2);padding:4px 8px;font:inherit;font-size:11.5px;cursor:pointer}
+#page-econ .ecgrid button:hover{background:var(--tint)}
+#page-econ .ecgrid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+#page-econ .ecrow2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:start}
+@media (max-width:1100px){#page-econ .ecrow2{grid-template-columns:1fr}}
+#page-econ .ect{width:100%;border-collapse:collapse;font-size:12px;background:#050505;border:1px solid var(--line2)}
+#page-econ .ect th{background:#120c03;color:var(--accent);text-align:right;padding:3px 7px;font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.03em;position:sticky;top:0}
+#page-econ .ect th:first-child,#page-econ .ect td:first-child{text-align:left}
+#page-econ .ect td{padding:2px 7px;border-top:1px solid #1d1405;color:#e6c27a;white-space:nowrap}
+#page-econ .ect td.n{text-align:right;font-variant-numeric:tabular-nums}
+#page-econ .ect tbody tr[data-c],#page-econ .ect tbody tr[data-i],#page-econ .ect tbody tr[data-b],#page-econ .ect tbody tr[data-p],#page-econ .ect tbody tr[data-f]{cursor:pointer}
+#page-econ .ect tbody tr:hover{background:var(--tint)}
+#page-econ .ect tr.sel{background:var(--tint);outline:1px solid var(--flip)}
+#page-econ .ect tr.tot td{color:var(--flip);font-weight:600}
+#page-econ .ect th.srt{color:var(--flip)}
+#page-econ .mxwrap{overflow:auto;max-height:70vh}
+#page-econ .mx th{cursor:pointer}
+#page-econ .mx td.cn{color:var(--flip)}
+#page-econ .pbar{width:90px;height:7px;background:#1d1405}
+#page-econ .pbar i{display:block;height:100%}
+#page-econ .chip{display:inline-block;background:var(--tint);color:var(--accent);border:1px solid var(--line2);padding:1px 7px;margin-right:4px;font-size:11.5px;cursor:pointer;border-radius:10px}
+#page-econ .ectabs{display:grid;gap:8px}
+#page-econ .mccard{background:#050505;border:1px solid var(--line2);padding:6px 8px;cursor:pointer;min-width:0}
+#page-econ .mccard:hover{background:var(--tint)}
+#page-econ .mccard.sel{border-color:var(--flip);background:var(--tint)}
+#page-econ .mccard.none{opacity:.45;cursor:default}
+#page-econ .mccard .nm{color:var(--accent);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#page-econ .mccard .vl b{color:var(--flip);font-size:20px;font-weight:600}
+#page-econ .mccard .dt{color:var(--mute);font-size:11px}
+#page-econ .mccard svg{display:block;width:100%;height:38px;margin-top:3px}
+#page-econ .qdx{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px;padding:8px 12px 10px;border-top:1px solid #2a1d08;background:#0a0702}
+#page-econ .qdx div{font-size:12.5px;line-height:1.55;color:#e6c27a}
+#page-econ .qdx b{display:block;color:var(--accent);text-transform:uppercase;letter-spacing:.05em;font-size:10.5px;margin-bottom:2px}
+
+#page-econ .ecg{margin:0 0 10px;border:1px solid #3a2a0c;background:#0d0a04;border-radius:4px}
+#page-econ .ecg>summary{cursor:pointer;padding:7px 10px;font-size:12.5px;color:#e6c27a;list-style:none}
+#page-econ .ecg>summary::-webkit-details-marker{display:none}
+#page-econ .gtag{background:var(--accent);color:#000;font-size:10px;font-weight:700;letter-spacing:.06em;padding:1px 6px;border-radius:2px;margin-right:6px}
+#page-econ .gbody{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:8px;padding:6px 10px 10px;border-top:1px solid #2a1d08}
+#page-econ .gcard{background:#0a0702;border:1px solid #2a1d08;padding:8px 10px;border-radius:3px}
+#page-econ .gm{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--accent);margin-bottom:3px}
+#page-econ .gn{font-size:15px;font-weight:600;margin-bottom:3px}
+#page-econ .gr{font-size:12.5px;line-height:1.5;color:#f0dcae;padding-left:7px;margin:3px 0}
+#page-econ .gw{font-size:11.5px;line-height:1.5;color:#a8946a;margin-top:4px}
+#page-econ .gb{margin-top:6px;display:flex;flex-wrap:wrap;gap:5px}
+#page-econ .gadd{background:#1a1206;border:1px solid #4a3512;color:#e6c27a;font-size:11px;padding:2px 7px;border-radius:3px;cursor:pointer}
+#page-econ .gadd:hover{border-color:var(--accent);color:var(--accent)}
+#page-econ .gnone{padding:6px;font-size:12px;color:#a8946a}

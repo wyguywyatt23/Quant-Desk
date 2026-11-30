@@ -1,0 +1,49 @@
+/* ENTRY page */
+.enw{padding:8px 16px 26px;display:grid;gap:8px}
+.enbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:#050505;border:1px solid var(--line2);padding:6px 8px}
+.enbar b{color:var(--flip)}
+.enbar input#enSym{width:130px;background:#000;color:var(--flip);border:1px solid var(--line2);padding:2px 6px;text-transform:uppercase}
+.enbar input#enEq{background:#000;color:var(--flip);border:1px solid var(--line2);padding:2px 6px}
+.enbar button.primary{background:var(--accent);color:#000;border:0;padding:2px 14px;font-weight:700;cursor:pointer}
+.enbar .engray{color:var(--accent);font-size:12px;margin-left:auto}
+.enseg{display:flex}.enseg button{background:#000;color:var(--accent);border:1px solid var(--line2);padding:1px 9px;cursor:pointer}.enseg button.on{background:var(--accent);color:#000}
+.enchips{display:flex;gap:4px;flex-wrap:wrap;align-items:center;font-size:12px}
+.enchips button{background:#050505;color:var(--accent);border:1px solid var(--line2);padding:0 7px;cursor:pointer}
+.enchips button.sg{border-color:#3dff7a;color:#3dff7a}
+.engray,.gy{color:var(--mute)}
+.enstat{color:var(--mute);font-size:12px;min-height:16px}.enstat.err{color:#ff4d4d}
+.envd{border:1px solid var(--line2);padding:10px 14px;display:flex;gap:16px;align-items:center;background:#050505}
+.envd .enhead{font-size:26px;font-weight:800;letter-spacing:.04em;min-width:150px}
+.envd.go{border-color:#33dd66}.envd.go .enhead{color:#33dd66}
+.envd.wait{border-color:var(--accent)}.envd.wait .enhead{color:var(--accent)}
+.envd.no{border-color:#ff4d4d}.envd.no .enhead{color:#ff4d4d}
+.enwhy{color:#ddd;font-size:14px;line-height:1.45}
+.engrid{display:grid;grid-template-columns:1.2fr 1fr;gap:8px}
+@media(max-width:1000px){.engrid{grid-template-columns:1fr}.envd{flex-direction:column;align-items:flex-start}}
+.enbox{background:#050505;border:1px solid var(--line2);min-width:0}
+.enbox h2{margin:0;background:var(--accent);color:#000;font-size:12px;padding:2px 8px;text-transform:uppercase;letter-spacing:.04em}
+.engate{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}
+.engate th{background:var(--tint);color:var(--accent);text-align:left;padding:3px 8px}
+.engate td{padding:3px 8px;border-top:1px solid var(--tint)}
+.engate .up,.enplan .up{color:#33dd66}.engate .dn,.enplan .dn{color:#ff4d4d}
+.enrule,.ennote,.ennote2{color:var(--mute);font-size:11px;line-height:1.5;padding:6px 8px}
+.ennote{color:var(--accent)}
+.enplan{border-top:1px solid var(--line2);padding:6px 8px}
+.enplan h3{margin:0 0 4px;color:var(--flip);font-size:12px;text-transform:uppercase}
+.enplan table{width:100%;border-collapse:collapse;font-size:12px}.enplan td{padding:2px 6px;border-top:1px solid var(--tint)}.enplan td:first-child{color:var(--mute);width:90px}
+.envd .enhead small{display:block;font-size:11px;font-weight:400;letter-spacing:.08em;color:var(--mute)}
+.enother{margin-top:4px;font-size:12px;color:var(--mute)}.enother b.go{color:#33dd66}.enother b.wait{color:var(--accent)}.enother b.no{color:#ff4d4d}
+.enrb{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:6px 8px;border-bottom:1px solid var(--tint)}
+.enrb button,.enrb select{background:#000;color:var(--accent);border:1px solid var(--line2);padding:2px 9px;cursor:pointer}
+#enConds{padding:4px 8px}
+.encr{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:4px 0;border-top:1px solid var(--tint);font-size:12px}
+.encr:first-child{border-top:0}.encr.off{opacity:.45}
+.encr select,.encr input[type=number],.enset input,.enset select{background:#000;color:var(--flip);border:1px solid var(--line2);padding:1px 4px;font-size:12px}
+.encr input[type=number]{width:62px}.encr .enp{color:var(--mute);font-size:11px;display:inline-flex;gap:3px;align-items:center}.encr .enp input{width:46px}
+.encr .x{background:none;border:0;color:#ff4d4d;cursor:pointer;font-size:14px}
+.encr .live{margin-left:auto;font-size:11px;min-width:150px;text-align:right}.encr .live.up{color:#33dd66}.encr .live.dn{color:#ff4d4d}
+.enset{display:flex;gap:12px;flex-wrap:wrap;padding:6px 8px;border-top:1px solid var(--line2);color:var(--accent);font-size:12px}.enset input{width:64px}
+.engate td,.engate th{text-align:left}.engate td:last-child{white-space:nowrap}
+.enpre{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:4px 8px;border-bottom:1px solid var(--tint);font-size:12px}
+.enpre input{background:#000;color:var(--flip);border:1px solid var(--line2);padding:2px 6px;width:170px}
+.enpre button,.enpre select{background:#000;color:var(--accent);border:1px solid var(--line2);padding:2px 9px;cursor:pointer}

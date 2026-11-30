@@ -1,0 +1,16 @@
+/* ===== MULTI + SCAN + alert banners ===== */
+#page-multi .mw{padding:8px 16px 26px;display:grid;gap:8px}
+.mgrid{display:grid;gap:8px}.mgrid.c2{grid-template-columns:1fr 1fr}.mgrid.c3{grid-template-columns:1fr 1fr 1fr}.mgrid.c1{grid-template-columns:1fr}
+.mcell{background:#050505;border:1px solid var(--line2);display:flex;flex-direction:column;min-width:0}
+.mcell>header{display:flex;gap:6px;align-items:center;background:var(--accent);color:#000;padding:2px 6px}
+.mcell>header input{width:84px;background:#000;color:var(--flip);border:0;font-weight:700;text-transform:uppercase;padding:1px 4px}
+.mcell>header .px{margin-left:auto;font-weight:700;font-variant-numeric:tabular-nums}
+.mcell>header button{background:#000;color:var(--accent);border:0;padding:0 6px}
+.mcell .mch{height:calc((100vh - 230px)/var(--rows,2));min-height:230px}
+#page-scan .sw{padding:8px 16px 26px;display:grid;gap:8px}
+.scbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:#050505;border:1px solid var(--line2);padding:6px 8px}
+.scbar input#scExpr{flex:1;min-width:320px;font-family:Consolas,monospace}
+.scbar .pre button{margin-right:4px}
+#scTbl td.sym{cursor:pointer}
+#bbToast{position:fixed;right:16px;bottom:40px;z-index:400;display:flex;flex-direction:column;gap:8px}
+#bbToast div{background:#000;border:2px solid var(--flip);color:var(--flip);padding:8px 14px;font-weight:700;box-shadow:0 0 18px rgba(255,212,0,.35);cursor:pointer;animation:fu .9s ease-out}
